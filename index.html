@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonda Mentis — Cultura e Salute Mentale</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Raleway:wght@200;300;400;500&family=Space+Mono:wght@400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NAV -->
+    <nav id="nav">
+        <a href="#hero" class="nav-logo">Fonda Mentis</a>
+        <ul class="nav-links">
+            <li><a href="#identita">Associazione</a></li>
+            <li><a href="#attivita">Attività</a></li>
+            <li><a href="#evento">Echi della Mente</a></li>
+            <li><a href="#partecipa">Partecipa</a></li>
+            <li><a href="#contatti">Contatti</a></li>
+        </ul>
+    </nav>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">Grazie — ti risponderemo presto.</div>
+
+    <!-- HERO -->
+    <section id="hero">
+        <canvas id="waveCanvas"></canvas>
+        <div class="hero-content">
+            <span class="hero-eyebrow">Associazione Culturale</span>
+            <h1 class="hero-title">
+                Fonda<br>Mentis
+                <span>Cultura · Ascolto · Consapevolezza</span>
+            </h1>
+            <p class="hero-tagline">Un'associazione che sviluppa progetti artistici e partecipativi per una comprensione
+                più consapevole e inclusiva del benessere psicologico.</p>
+            <div class="hero-ctas">
+                <a href="#identita" class="btn-primary">Scopri l'associazione</a>
+                <a href="#attivita" class="btn-primary">Progetti e attività</a>
+                <a href="#contatti" class="btn-ghost">Collabora con noi →</a>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scorri</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- CHI SIAMO -->
+    <section id="identita">
+        <div class="identita-grid">
+            <div>
+                <span class="section-label reveal">Fondamento</span>
+                <h2 class="section-title reveal reveal-delay-1">Chi<br><em>siamo</em></h2>
+                <p class="section-body reveal reveal-delay-2">
+                    Fonda Mentis nasce dall'incontro tra pratiche culturali, sensibilità artistiche e attenzione al
+                    sociale, con l'obiettivo di costruire spazi di dialogo attorno alla salute mentale.
+                </p>
+                <br>
+                <p class="section-body reveal reveal-delay-3">
+                    Operiamo attraverso progetti che mettono al centro l'esperienza, il linguaggio artistico e la
+                    partecipazione attiva, favorendo connessioni profonde tra individui e comunità.
+                </p>
+            </div>
+
+
+            <div class="identita-visual reveal reveal-delay-2">
+                <svg class="wave-symbol wave-svg-anim" viewBox="0 0 320 320" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="160" cy="160" r="148" stroke="rgba(107,79,160,0.12)" stroke-width="1" />
+                    <circle cx="160" cy="160" r="120" stroke="rgba(107,79,160,0.15)" stroke-width="1" />
+                    <circle cx="160" cy="160" r="95" stroke="rgba(107,79,160,0.2)" stroke-width="1" />
+                    <circle cx="160" cy="160" r="72" stroke="rgba(107,79,160,0.25)" stroke-width="1.5" />
+                    <circle cx="160" cy="160" r="52" stroke="rgba(139,106,191,0.3)" stroke-width="1.5" />
+                    <circle cx="160" cy="160" r="34" stroke="rgba(139,106,191,0.4)" stroke-width="2" />
+                    <circle cx="160" cy="160" r="18" stroke="rgba(176,157,212,0.5)" stroke-width="2" />
+                    <!-- figure -->
+                    <ellipse cx="160" cy="148" rx="5" ry="7" fill="rgba(176,157,212,0.8)" />
+                    <line x1="160" y1="155" x2="160" y2="170" stroke="rgba(176,157,212,0.8)" stroke-width="2.5" />
+                    <line x1="160" y1="160" x2="152" y2="167" stroke="rgba(176,157,212,0.8)" stroke-width="2" />
+                    <line x1="160" y1="160" x2="168" y2="167" stroke="rgba(176,157,212,0.8)" stroke-width="2" />
+                    <line x1="160" y1="170" x2="155" y2="180" stroke="rgba(176,157,212,0.8)" stroke-width="2" />
+                    <line x1="160" y1="170" x2="165" y2="180" stroke="rgba(176,157,212,0.8)" stroke-width="2" />
+                    <!-- path -->
+                    <path d="M160 182 Q158 192 157 202 Q155 214 156 226" stroke="rgba(107,79,160,0.5)" stroke-width="2"
+                        fill="none" stroke-dasharray="3 3" />
+                    <!-- flowing line -->
+                    <path d="M160 226 Q200 250 240 200 Q280 150 300 120" stroke="rgba(74,111,165,0.4)"
+                        stroke-width="1.5" fill="none" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORGANIZZATORI -->
+    <section id="organizzatori">
+        <div class="organizzatori-header">
+            <span class="section-label reveal">Il Team</span>
+            <h2 class="section-title reveal reveal-delay-1">Menti dietro il<br><em>progetto</em></h2>
+        </div>
+
+        <div class="carousel-wrapper reveal reveal-delay-2">
+            <div class="carousel-track" id="carouselTrack">
+
+                <div class="organizzatore-card">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="./Resources/elisabeth.jpeg" alt="Elisabeth">
+                            <div class="card-overlay">
+                                <p class="card-description">Ricercatrice e sociologa con specializzazione in psicologia
+                                    e disturbi mentali, ha sviluppato il proprio percorso tra Europa e Asia, lavorando
+                                    in Corea del Sud, Irlanda e Bruxelles su tematiche legate alla salute mentale e ai
+                                    processi sociali contemporanei.
+
+                                    Ha collaborato con il parlamento spagnolo su progetti di sensibilizzazione rivolti
+                                    alle comunità italiane a Barcellona, contribuendo allo sviluppo di iniziative
+                                    culturali e di supporto.
+
+                                    All’interno di Fonda Mentis coordina la visione complessiva del progetto, gestendo
+                                    tempi, processi e relazioni tra le diverse aree. Il suo lavoro si concentra
+                                    sull’integrazione tra rigore metodologico e accessibilità culturale.
+                                    “Tenere insieme le complessità è il primo modo per renderle comprensibili.”
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-role">Direzione generale e Project Management</span>
+                            <h4 class="card-name">Elisabeth Esposito</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="organizzatore-card">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="./Resources/iara.jpeg" alt="Iara">
+                            <div class="card-overlay">
+                                <p class="card-description">Laureata presso l’Università FIAP di San Paolo (Brasile), si
+                                    è specializzata in curatela e pratiche artistiche contemporanee, con un focus sui
+                                    linguaggi interdisciplinari e sulle forme espressive legate all’identità e alla
+                                    memoria.
+
+                                    Ha lavorato in contesti culturali brasiliani collaborando con artisti emergenti e
+                                    spazi indipendenti, per poi trasferire il proprio percorso in Italia, sviluppando
+                                    progetti curatoriale tra arte e dimensione sociale.
+
+                                    In Fonda Mentis definisce la linea estetica e concettuale, curando la selezione
+                                    degli artisti e garantendo coerenza tra contenuti, linguaggi e esperienza del
+                                    pubblico.
+                                    “L’estetica non è superficie: è il modo in cui diamo senso a ciò che sentiamo.”</p>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-role">Direzione artistica e curatoriale</span>
+                            <h4 class="card-name">Iara De Luca</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="organizzatore-card">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="./Resources/karmen.jpeg" alt="Karmen">
+                            <div class="card-overlay">
+                                <p class="card-description">Professionista nell’ambito del marketing e della produzione
+                                    culturale, ha maturato esperienza nella gestione di eventi e campagne comunicative
+                                    tra Italia ed Europa, collaborando con realtà creative, festival indipendenti e
+                                    brand emergenti.
+
+                                    Si è occupata della pianificazione e realizzazione di eventi complessi, seguendo
+                                    ogni fase operativa: dalla scelta delle location alla gestione dei fornitori, fino
+                                    al coordinamento tecnico e al controllo dei budget.
+
+                                    In Fonda Mentis è responsabile della produzione: trasforma le idee progettuali in
+                                    esperienze concrete, garantendo sostenibilità, organizzazione e qualità esecutiva.
+                                    “Un’idea vale solo quando riesce a respirare nel mondo reale: io mi occupo di darle
+                                    spazio, struttura e tempo per farlo senza perdere la sua anima.”
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-role">Produzione · Marketing Director</span>
+                            <h4 class="card-name">Karmen Giambattista</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="organizzatore-card">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="./Resources/ilaria.jpeg" alt="Ilaria">
+                            <div class="card-overlay">
+                                <p class="card-description">Designer con formazione nell’ambito della comunicazione
+                                    visiva, si occupa di progettazione grafica e identità visiva per progetti culturali
+                                    e digitali.
+
+                                    Ha collaborato con realtà indipendenti e iniziative artistiche, sviluppando
+                                    linguaggi visivi capaci di tradurre contenuti complessi in forme accessibili e
+                                    riconoscibili.
+
+                                    In Fonda Mentis cura l’immagine del progetto, dalle grafiche agli elementi visivi
+                                    degli eventi, costruendo un’estetica coerente e significativa.
+                                    “Tradurre il complesso in qualcosa che si possa vedere è già un atto di cura.”</p>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-role">Responsabile contenuti · Design</span>
+                            <h4 class="card-name">Ilaria Carioni</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="organizzatore-card">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="./Resources/veronica.jpeg" alt="Veronica">
+                            <div class="card-overlay">
+                                <p class="card-description">Fotografa e visual storyteller, lavora tra documentazione
+                                    artistica ed eventi culturali, con particolare attenzione alla narrazione delle
+                                    persone e degli spazi.
+
+                                    Ha seguito progetti fotografici legati a performance, contesti urbani e realtà
+                                    emergenti, sviluppando uno sguardo attento alla dimensione emotiva e relazionale.
+
+                                    All’interno di Fonda Mentis si occupa della narrazione visiva e della
+                                    documentazione, contribuendo a costruire un racconto autentico e coerente
+                                    dell’esperienza.
+                                    “Raccontare significa scegliere cosa rendere visibile, e come farlo restare.”</p>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-role">Responsabile contenuti · Fotografia e storytelling</span>
+                            <h4 class="card-name">Veronica Banorri</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="organizzatore-card">
+                    <div class="card-inner">
+                        <div class="card-image">
+                            <img src="./Resources/francesca.jpeg" alt="Francesca">
+                            <div class="card-overlay">
+                                <p class="card-description">Originaria della Sardegna, ha sviluppato il proprio percorso
+                                    tra pratiche di gruppo, accoglienza e gestione del pubblico in contesti culturali e
+                                    sociali.
+
+                                    Ha collaborato con eventi e realtà territoriali occupandosi di organizzazione,
+                                    accoglienza e supporto ai partecipanti, con particolare attenzione alla creazione di
+                                    ambienti inclusivi e accessibili.
+
+                                    In Fonda Mentis segue il flusso del pubblico durante le attività, coordinando
+                                    accoglienza, facilitazione e sicurezza di base. Il suo ruolo è garantire che ogni
+                                    persona possa vivere l’esperienza in modo sereno e rispettoso.
+                                    “Uno spazio è sicuro quando chi entra può sentirsi accolto senza spiegarsi.”</p>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-role">Responsabile esperienza pubblico, sicurezza e facilitazione</span>
+                            <h4 class="card-name">Francesca Argiolas</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controlli Carousel -->
+            <div class="carousel-nav">
+                <button class="nav-btn prev" onclick="moveCarousel(-1)">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M19 12H5M12 19l-7-7 7-7" />
+                    </svg>
+                </button>
+                <button class="nav-btn next" onclick="moveCarousel(1)">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- MISSION VISION -->
+    <section id="mission">
+        <div style="max-width:1200px;margin:0 auto">
+            <span class="section-label reveal">Struttura</span>
+            <h2 class="section-title reveal reveal-delay-1">Mission &amp;<br><em>Vision</em></h2>
+        </div>
+        <div class="mission-grid">
+            <div class="mission-card reveal">
+                <div class="mission-card-label">Mission</div>
+                <h3>Promuovere consapevolezza</h3>
+                <p>Fonda Mentis promuove la salute mentale attraverso iniziative culturali, artistiche e partecipative,
+                    con l'obiettivo di favorire consapevolezza, inclusione e il superamento dello stigma. Ogni progetto
+                    è un gesto verso una società più aperta e umana.</p>
+            </div>
+            <div class="mission-card reveal reveal-delay-2">
+                <div class="mission-card-label">Vision</div>
+                <h3>Un benessere condiviso</h3>
+                <p>Costruire un contesto culturale in cui la salute mentale sia riconosciuta come parte integrante del
+                    benessere collettivo — accessibile, condivisa e libera da pregiudizi. Un futuro in cui nessuno si
+                    senta solo nel proprio percorso interiore.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ATTIVITA -->
+    <section id="attivita">
+        <div class="attivita-header">
+            <span class="section-label reveal">Le onde prendono forma</span>
+            <h2 class="section-title reveal reveal-delay-1">Le nostre<br><em>attività</em></h2>
+            <p class="section-body reveal reveal-delay-2">Le attività di Fonda Mentis si sviluppano attraverso formati
+                diversi, accomunati da un approccio esperienziale e multidisciplinare che pone l'essere umano al centro.
+            </p>
+        </div>
+        <div class="cards-grid">
+            <div class="activity-card reveal">
+                <svg class="card-wave" viewBox="0 0 60 60" fill="none">
+                    <circle cx="30" cy="30" r="28" stroke="rgba(107,79,160,0.3)" stroke-width="1" />
+                    <circle cx="30" cy="30" r="20" stroke="rgba(107,79,160,0.4)" stroke-width="1" />
+                    <circle cx="30" cy="30" r="12" stroke="rgba(139,106,191,0.5)" stroke-width="1.5" />
+                    <circle cx="30" cy="30" r="5" fill="rgba(176,157,212,0.6)" />
+                </svg>
+                <h4>Eventi Culturali</h4>
+                <p>Rassegne, mostre e momenti di apertura pubblica che rendono visibili i temi della salute mentale
+                    attraverso il linguaggio dell'arte e della cultura.</p>
+            </div>
+            <div class="activity-card reveal reveal-delay-1">
+                <svg class="card-wave" viewBox="0 0 60 60" fill="none">
+                    <path d="M10 30 Q20 10 30 30 Q40 50 50 30" stroke="rgba(107,79,160,0.5)" stroke-width="1.5"
+                        fill="none" />
+                    <path d="M5 30 Q17.5 5 30 30 Q42.5 55 55 30" stroke="rgba(139,106,191,0.3)" stroke-width="1"
+                        fill="none" />
+                    <path d="M15 30 Q22.5 15 30 30 Q37.5 45 45 30" stroke="rgba(176,157,212,0.4)" stroke-width="1.5"
+                        fill="none" />
+                    <circle cx="30" cy="30" r="3" fill="rgba(176,157,212,0.7)" />
+                </svg>
+                <h4>Esperienze Immersive</h4>
+                <p>Percorsi multisensoriali che invitano il pubblico a esplorare stati interiori attraverso suono, luce
+                    e spazio, in un ambiente di ascolto protetto.</p>
+            </div>
+            <div class="activity-card reveal reveal-delay-2">
+                <svg class="card-wave" viewBox="0 0 60 60" fill="none">
+                    <rect x="8" y="20" width="44" height="28" rx="1" stroke="rgba(107,79,160,0.4)" stroke-width="1" />
+                    <path d="M20 20 V14 Q30 8 40 14 V20" stroke="rgba(139,106,191,0.4)" stroke-width="1" fill="none" />
+                    <circle cx="22" cy="34" r="4" stroke="rgba(176,157,212,0.5)" stroke-width="1.5" />
+                    <circle cx="38" cy="34" r="4" stroke="rgba(176,157,212,0.5)" stroke-width="1.5" />
+                    <line x1="26" y1="34" x2="34" y2="34" stroke="rgba(107,79,160,0.4)" stroke-width="1"
+                        stroke-dasharray="2 2" />
+                </svg>
+                <h4>Laboratori &amp; Incontri</h4>
+                <p>Spazi di partecipazione attiva dove il dialogo, la scrittura creativa e le arti diventano strumenti
+                    di elaborazione e connessione tra persone.</p>
+            </div>
+            <div class="activity-card reveal reveal-delay-3">
+                <svg class="card-wave" viewBox="0 0 60 60" fill="none">
+                    <circle cx="20" cy="22" r="8" stroke="rgba(107,79,160,0.4)" stroke-width="1.5" />
+                    <circle cx="40" cy="22" r="8" stroke="rgba(139,106,191,0.4)" stroke-width="1.5" />
+                    <circle cx="30" cy="40" r="8" stroke="rgba(176,157,212,0.4)" stroke-width="1.5" />
+                    <line x1="27" y1="27" x2="33" y2="27" stroke="rgba(176,157,212,0.3)" stroke-width="1" />
+                    <line x1="23" y1="30" x2="27" y2="34" stroke="rgba(107,79,160,0.3)" stroke-width="1" />
+                    <line x1="37" y1="30" x2="33" y2="34" stroke="rgba(139,106,191,0.3)" stroke-width="1" />
+                </svg>
+                <h4>Collaborazioni Artistiche</h4>
+                <p>Progetti co-creati con artisti, musicisti, scrittori e performer per sviluppare linguaggi originali
+                    attorno ai temi del benessere e dell'identità.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENTO -->
+    <section id="evento" style="padding:0">
+        <div class="evento-hero">
+            <div class="evento-bg"></div>
+            <div class="evento-info">
+                <div class="evento-date-badge reveal">26 Maggio 2026 · ore 9:00</div>
+                <h2 class="evento-title reveal reveal-delay-1">Echi<br>della<br>Mente</h2>
+                <p class="evento-subtitle reveal reveal-delay-2">Rassegna musicale immersiva sulla salute mentale</p>
+                <p class="evento-desc reveal reveal-delay-2">Un percorso esperienziale tra suono, spazio ed emozione che
+                    invita il pubblico a esplorare stati interiori e nuove forme di ascolto. Una giornata intera di
+                    musica, arte e riflessione collettiva.</p>
+                <div class="evento-meta reveal reveal-delay-3">
+                    <div class="evento-meta-row">
+                        <div class="meta-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                        </div>
+                        <span>26 Maggio 2026 · 09:00 – 22:00</span>
+                    </div>
+                    <div class="evento-meta-row">
+                        <div class="meta-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <span>Ex Ospedale Psichiatrico, Parma</span>
+                    </div>
+                    <div class="evento-meta-row">
+                        <div class="meta-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <span>Accesso libero · Registrazione consigliata</span>
+                    </div>
+                </div>
+                <div class="hero-ctas" style="opacity:1;animation:none;flex-wrap:wrap">
+                    <a href="#contatti" class="btn-primary">Registrati all'evento</a>
+                    <a href="#partecipa" class="btn-ghost">Vuoi collaborare? →</a>
+                </div>
+            </div>
+            <div class="evento-visual">
+                <svg class="evento-wave-large" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="190" cy="190" r="175" stroke="rgba(107,79,160,0.08)" stroke-width="1" />
+                    <circle cx="190" cy="190" r="152" stroke="rgba(107,79,160,0.1)" stroke-width="1" />
+                    <circle cx="190" cy="190" r="130" stroke="rgba(107,79,160,0.13)" stroke-width="1" />
+                    <circle cx="190" cy="190" r="108" stroke="rgba(107,79,160,0.17)" stroke-width="1.5" />
+                    <circle cx="190" cy="190" r="88" stroke="rgba(107,79,160,0.22)" stroke-width="1.5" />
+                    <circle cx="190" cy="190" r="68" stroke="rgba(139,106,191,0.28)" stroke-width="2" />
+                    <circle cx="190" cy="190" r="50" stroke="rgba(139,106,191,0.35)" stroke-width="2" />
+                    <circle cx="190" cy="190" r="34" stroke="rgba(176,157,212,0.45)" stroke-width="2" />
+                    <circle cx="190" cy="190" r="20" stroke="rgba(176,157,212,0.6)" stroke-width="2.5" />
+                    <circle cx="190" cy="190" r="8" fill="rgba(176,157,212,0.8)" />
+                    <ellipse cx="190" cy="175" rx="5" ry="7" fill="rgba(176,157,212,0.9)" />
+                    <line x1="190" y1="182" x2="190" y2="198" stroke="rgba(176,157,212,0.9)" stroke-width="3" />
+                    <line x1="190" y1="188" x2="182" y2="196" stroke="rgba(176,157,212,0.9)" stroke-width="2.5" />
+                    <line x1="190" y1="188" x2="198" y2="196" stroke="rgba(176,157,212,0.9)" stroke-width="2.5" />
+                    <line x1="190" y1="198" x2="185" y2="210" stroke="rgba(176,157,212,0.9)" stroke-width="2.5" />
+                    <line x1="190" y1="198" x2="195" y2="210" stroke="rgba(176,157,212,0.9)" stroke-width="2.5" />
+                    <path d="M190 210 Q240 280 300 250" stroke="rgba(74,111,165,0.5)" stroke-width="2" fill="none" />
+                </svg>
+                <div class="evento-pillars">
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M9 18V5l12-2v13" />
+                                <circle cx="6" cy="18" r="3" />
+                                <circle cx="18" cy="16" r="3" />
+                            </svg>
+                        </div>
+                        <span>Musica</span>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <circle cx="12" cy="12" r="4" />
+                                <line x1="4.93" y1="4.93" x2="9.17" y2="9.17" />
+                                <line x1="14.83" y1="14.83" x2="19.07" y2="19.07" />
+                            </svg>
+                        </div>
+                        <span>Arti Sensoriali</span>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <circle cx="12" cy="12" r="6" />
+                                <circle cx="12" cy="12" r="2" />
+                            </svg>
+                        </div>
+                        <span>Riflessione</span>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            </svg>
+                        </div>
+                        <span>Comunita'</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROGRAMMA -->
+        <div class="evento-programma" style="background:var(--deep)">
+            <span class="section-label reveal">Il programma</span>
+            <h2 class="section-title reveal reveal-delay-1">26 Maggio —<br><em>Una giornata intera</em></h2>
+            <div class="programma-grid">
+                <div class="programma-time reveal">09:00</div>
+                <div class="programma-content reveal reveal-delay-1">
+                    <span class="programma-tag">Apertura</span>
+                    <h4>Porte aperte e installazioni</h4>
+                    <p>Accoglienza del pubblico tra installazioni sonore e visive distribuite negli spazi dell'ex
+                        ospedale psichiatrico. Libera esplorazione.</p>
+                </div>
+                <div class="programma-time reveal">10:30</div>
+                <div class="programma-content reveal reveal-delay-1">
+                    <span class="programma-tag">Conferenza</span>
+                    <h4>Parole che curano — Il linguaggio della salute mentale</h4>
+                    <p>Tavola rotonda con psicologi, artisti e operatori culturali attorno al potere del linguaggio nel
+                        modificare la percezione sociale della salute mentale.</p>
+                </div>
+                <div class="programma-time reveal">13:00</div>
+                <div class="programma-content reveal reveal-delay-1">
+                    <span class="programma-tag">Pausa</span>
+                    <h4>Pranzo condiviso</h4>
+                    <p>Momento di sosta e incontro informale tra partecipanti, artisti e ospiti.</p>
+                </div>
+                <div class="programma-time reveal">15:00</div>
+                <div class="programma-content reveal reveal-delay-1">
+                    <span class="programma-tag">Laboratorio</span>
+                    <h4>Risonanze — scrittura e suono</h4>
+                    <p>Laboratorio partecipativo guidato da un musicista e una scrittrice. I partecipanti esploreranno
+                        la relazione tra memoria, emozione e suono attraverso la creazione collettiva.</p>
+                </div>
+                <div class="programma-time reveal">17:30</div>
+                <div class="programma-content reveal reveal-delay-1">
+                    <span class="programma-tag">Performance</span>
+                    <h4>Echi — concerto site-specific</h4>
+                    <p>Concerto immersivo nello spazio storico. Musica elettronica ambientale e voce si fondono con
+                        l'architettura per creare un'esperienza sensoriale unica.</p>
+                </div>
+                <div class="programma-time reveal">19:30</div>
+                <div class="programma-content reveal reveal-delay-1">
+                    <span class="programma-tag">Chiusura</span>
+                    <h4>Cerchio di chiusura &amp; aperitivo</h4>
+                    <p>Restituzione collettiva dell'esperienza, brindisi condiviso e saluti. Spazio libero per
+                        continuare le conversazioni.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPAZI -->
+    <section id="spazi">
+        <div class="spazi-grid">
+            <div>
+                <span class="section-label reveal">Dove accade</span>
+                <h2 class="section-title reveal reveal-delay-1">Gli<br><em>spazi</em></h2>
+                <p class="section-body reveal reveal-delay-2">Fonda Mentis opera in dialogo con il territorio,
+                    valorizzando spazi carichi di memoria e significato.</p>
+                <br>
+                <p class="section-body reveal reveal-delay-3">Luoghi storicamente legati all'esclusione vengono
+                    reinterpretati come ambienti di incontro, espressione e partecipazione — restituiti alla comunità
+                    attraverso la cultura.</p>
+            </div>
+            <div class="spazi-visual reveal reveal-delay-2">
+                <div class="spazi-placeholder">
+                    <div class="spazi-overlay"></div>
+                    <div class="spazi-wave-overlay">
+                        <svg viewBox="0 0 400 400" width="400" height="400" fill="none">
+                            <circle cx="200" cy="200" r="190" stroke="rgba(107,79,160,0.4)" stroke-width="1" />
+                            <circle cx="200" cy="200" r="155" stroke="rgba(107,79,160,0.4)" stroke-width="1" />
+                            <circle cx="200" cy="200" r="120" stroke="rgba(139,106,191,0.5)" stroke-width="1.5" />
+                            <circle cx="200" cy="200" r="88" stroke="rgba(139,106,191,0.6)" stroke-width="2" />
+                            <circle cx="200" cy="200" r="58" stroke="rgba(176,157,212,0.7)" stroke-width="2" />
+                            <circle cx="200" cy="200" r="30" stroke="rgba(176,157,212,0.8)" stroke-width="2.5" />
+                        </svg>
+                    </div>
+                    <p
+                        style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:rgba(176,157,212,0.6);text-align:center;padding:40px;position:relative;z-index:1;line-height:1.6">
+                        "Il luogo è già<br>parte del messaggio"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNERSHIP -->
+    <section id="partnership">
+        <div class="partnership-inner">
+            <div>
+                <span class="section-label reveal">Rete</span>
+                <h2 class="section-title reveal reveal-delay-1">Partner &amp;<br><em>collaborazioni</em></h2>
+                <p class="section-body reveal reveal-delay-2">Fonda Mentis collabora con enti pubblici, istituzioni
+                    culturali e realtà del terzo settore per sviluppare progetti condivisi e sostenibili.</p>
+                <br>
+                <p class="section-body reveal reveal-delay-3" style="margin-bottom:36px">Le partnership rappresentano
+                    uno strumento fondamentale per ampliare l'impatto e favorire la diffusione di una cultura della
+                    salute mentale.</p>
+                <a href="#contatti" class="btn-primary reveal reveal-delay-4">Diventa partner</a>
+            </div>
+            <div class="reveal reveal-delay-2">
+                <div class="partner-logos">
+                    <div class="partner-slot">Ente Pubblico</div>
+                    <div class="partner-slot">Istituzione Culturale</div>
+                    <div class="partner-slot">Terzo Settore</div>
+                    <div class="partner-slot">Fondazione</div>
+                    <div class="partner-slot">Università</div>
+                    <div class="partner-slot">Spazio Arte</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTECIPA -->
+    <section id="partecipa">
+        <div class="partecipa-inner">
+            <span class="section-label reveal">Ingresso</span>
+            <h2 class="section-title reveal reveal-delay-1">Partecipa<br><em>con noi</em></h2>
+            <p class="section-body reveal reveal-delay-2" style="margin:0 auto">Partecipare significa contribuire alla
+                costruzione di uno spazio collettivo di ascolto e consapevolezza.</p>
+            <div class="options-grid reveal reveal-delay-2">
+                <div class="option-item">
+                    <span class="option-number">01</span>
+                    <h4>Agli eventi</h4>
+                    <p>Prendi parte alle rassegne, ai laboratori e alle esperienze immersive. Ogni appuntamento è aperto
+                        e accessibile.</p>
+                </div>
+                <div class="option-item">
+                    <span class="option-number">02</span>
+                    <h4>Proponi</h4>
+                    <p>Hai un'idea, un progetto, una collaborazione in mente? Siamo sempre aperti a proposte creative e
+                        significative.</p>
+                </div>
+                <div class="option-item">
+                    <span class="option-number">03</span>
+                    <h4>Sostieni</h4>
+                    <p>Il tuo contributo ci permette di continuare a creare spazi di cultura e ascolto per la comunità.
+                    </p>
+                </div>
+            </div>
+            <a href="#contatti" class="btn-primary reveal reveal-delay-3">Contattaci</a>
+        </div>
+    </section>
+
+    <!-- CONTATTI + NEWSLETTER + DONAZIONE -->
+    <section id="contatti">
+        <div style="max-width:1200px;margin:0 auto">
+            <span class="section-label reveal">Connessione</span>
+            <h2 class="section-title reveal reveal-delay-1">Scrivici &amp;<br><em>rimaniamo in contatto</em></h2>
+        </div>
+        <div class="contatti-grid">
+            <div>
+                <div class="newsletter-box">
+                    <h3>Newsletter</h3>
+                    <p>Iscriviti per ricevere aggiornamenti sugli eventi, i progetti e le iniziative di Fonda Mentis.
+                        Nessuno spam — solo cultura.</p>
+                    <div class="newsletter-form">
+                        <div class="form-field">
+                            <label>Il tuo nome</label>
+                            <input type="text" id="nl-nome" placeholder="Nome e cognome">
+                        </div>
+                        <div class="form-field">
+                            <label>Email</label>
+                            <div class="newsletter-inline">
+                                <input type="email" id="nl-email" placeholder="la@tua.email">
+                                <button class="btn-primary" onclick="handleNewsletter()">Iscriviti</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="donation-box" style="margin-top:48px">
+                    <h4>Sostieni Fonda Mentis</h4>
+                    <p style="font-size:0.85rem;line-height:1.8;color:var(--cream-dim)">Il tuo contributo rende
+                        possibili i nostri progetti culturali e sociali. Scegli l'importo:</p>
+                    <div class="donation-amounts">
+                        <button class="amount-btn" onclick="selectAmount(this, '€10')">€10</button>
+                        <button class="amount-btn active" onclick="selectAmount(this, '€25')">€25</button>
+                        <button class="amount-btn" onclick="selectAmount(this, '€50')">€50</button>
+                        <button class="amount-btn" onclick="selectAmount(this, '€100')">€100</button>
+                    </div>
+                    <button class="btn-primary" onclick="handleDonation()"
+                        style="width:100%;text-align:center;display:block;border:1px solid var(--violet)">Dona
+                        ora</button>
+                </div>
+            </div>
+            <div>
+                <h3
+                    style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:2rem;color:var(--white);margin-bottom:16px;font-style:italic">
+                    Scrivici</h3>
+                <p style="font-size:0.88rem;line-height:1.9;color:var(--cream-dim);margin-bottom:32px">Proposta di
+                    collaborazione, richiesta di informazioni, o semplicemente un saluto. Ogni messaggio è benvenuto.
+                </p>
+                <div class="contact-form">
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                        <div class="form-field">
+                            <label>Nome</label>
+                            <input type="text" id="cf-nome" placeholder="Nome">
+                        </div>
+                        <div class="form-field">
+                            <label>Cognome</label>
+                            <input type="text" id="cf-cognome" placeholder="Cognome">
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label>Email</label>
+                        <input type="email" id="cf-email" placeholder="email@esempio.it">
+                    </div>
+                    <div class="form-field">
+                        <label>Tipo di richiesta</label>
+                        <select id="cf-tipo">
+                            <option value="">Seleziona...</option>
+                            <option>Proposta di collaborazione</option>
+                            <option>Partnership istituzionale</option>
+                            <option>Iscrizione associazione</option>
+                            <option>Informazioni eventi</option>
+                            <option>Proposta artistica</option>
+                            <option>Altro</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label>Messaggio</label>
+                        <textarea id="cf-messaggio"
+                            placeholder="Raccontaci la tua idea o la tua richiesta..."></textarea>
+                    </div>
+                    <button class="btn-primary" onclick="handleContact()"
+                        style="align-self:flex-start;padding:14px 40px">Invia →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="nav-logo" style="font-size:1.4rem">Fonda Mentis</div>
+                <p>Associazione culturale che promuove la salute mentale attraverso arte, cultura e partecipazione.
+                    Parma, Italia.</p>
+            </div>
+            <div class="footer-col">
+                <h5>Associazione</h5>
+                <ul>
+                    <li><a href="#identita">Chi siamo</a></li>
+                    <li><a href="#mission">Mission &amp; Vision</a></li>
+                    <li><a href="#attivita">Attività</a></li>
+                    <li><a href="#spazi">Spazi</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Partecipa</h5>
+                <ul>
+                    <li><a href="#evento">Echi della Mente</a></li>
+                    <li><a href="#partnership">Diventa partner</a></li>
+                    <li><a href="#contatti">Iscriviti</a></li>
+                    <li><a href="#contatti">Dona</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Contatti</h5>
+                <ul>
+                    <li><a href="mailto:info@fondamentis.it">info@fondamentis.it</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>©️ 2026 Fonda Mentis APS — Tutti i diritti riservati</span>
+            <span>P. IVA 00000000000</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
