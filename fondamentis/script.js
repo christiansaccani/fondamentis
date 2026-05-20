@@ -155,3 +155,15 @@ function moveCarousel(direction) {
         behavior: 'smooth'
     });
 }
+
+function scrollGallery(direction) {
+    const track = document.getElementById('galleryTrack');
+    const item = track.querySelector('.gallery-item');
+
+    const scrollAmount = item.offsetWidth + 24;
+
+    track.scrollBy({
+        left: direction * scrollAmount,
+        behavior: 'smooth'
+    });
+}

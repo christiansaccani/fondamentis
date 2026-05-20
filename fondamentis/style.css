@@ -1450,3 +1450,213 @@ footer {
         flex: 0 0 260px;
     }
 }
+
+/* =========================
+   ATTIVITA GALLERY
+========================= */
+
+.attivita-gallery {
+    position: relative;
+    max-width: 1200px;
+    margin: 50px auto 80px;
+    overflow: hidden;
+}
+
+.gallery-track {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding-bottom: 10px;
+}
+
+.gallery-track::-webkit-scrollbar {
+    display: none;
+}
+
+.gallery-item {
+    flex: 0 0 520px;
+    height: 320px;
+    position: relative;
+    overflow: hidden;
+    background: var(--card);
+    border: 1px solid rgba(107, 79, 160, 0.12);
+    transition: transform 0.4s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(0.15) brightness(0.9);
+    transition:
+        transform 0.9s cubic-bezier(0.19, 1, 0.22, 1),
+        filter 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+    filter: grayscale(0) brightness(1);
+}
+
+/* overlay elegante */
+.gallery-item::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(8, 8, 15, 0.55),
+        transparent 50%
+    );
+    pointer-events: none;
+}
+
+/* glow viola soft */
+.gallery-item::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at top right,
+        rgba(107, 79, 160, 0.14),
+        transparent 45%
+    );
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.gallery-item:hover::before {
+    opacity: 1;
+}
+
+/* =========================
+   FRECCE NAV
+========================= */
+
+.gallery-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 46px;
+    border: 1px solid rgba(107, 79, 160, 0.3);
+    background: rgba(13, 13, 26, 0.6);
+    color: var(--violet-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: none;
+    z-index: 5;
+    backdrop-filter: blur(12px);
+    transition: all 0.3s ease;
+}
+
+.gallery-nav:hover {
+    background: var(--violet);
+    color: var(--white);
+    border-color: var(--violet);
+}
+
+.gallery-nav.left {
+    left: 0px;
+}
+
+.gallery-nav.right {
+    right: 0px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+    .gallery-item {
+        flex: 0 0 85%;
+        height: 240px;
+    }
+
+    .gallery-nav.left {
+        left: 10px;
+    }
+
+    .gallery-nav.right {
+        right: 10px;
+    }
+}
+
+/* =========================
+   ECHI DELLA MENTE - GALLERY
+========================= */
+
+.echi-gallery {
+    width: 100%;
+    margin: 50px auto 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+#echi {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.echi-item {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+    border: 1px solid rgba(107, 79, 160, 0.15);
+    background: var(--card);
+}
+
+.echi-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(0.2) brightness(0.9);
+    transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1),
+                filter 0.4s ease;
+}
+
+.echi-item:hover img {
+    transform: scale(1.06);
+    filter: grayscale(0) brightness(1);
+}
+
+/* overlay soft coerente con resto sito */
+.echi-item::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at top,
+        rgba(107, 79, 160, 0.12),
+        transparent 60%
+    );
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.echi-item:hover::after {
+    opacity: 1;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+    .echi-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .echi-item {
+        height: 240px;
+    }
+}

@@ -51,10 +51,6 @@
                 <a href="#contatti" class="btn-ghost">Collabora con noi →</a>
             </div>
         </div>
-        <div class="scroll-hint">
-            <span>Scorri</span>
-            <div class="scroll-line"></div>
-        </div>
     </section>
 
     <!-- CHI SIAMO -->
@@ -325,6 +321,57 @@
                 diversi, accomunati da un approccio esperienziale e multidisciplinare che pone l'essere umano al centro.
             </p>
         </div>
+
+<div class="attivita-gallery reveal">
+    
+    <button class="gallery-nav left" onclick="scrollGallery(-1)">
+        ‹
+    </button>
+
+    <div class="gallery-track" id="galleryTrack">
+        <div class="gallery-item">
+            <img src="Resources/attivita-1.jpeg" alt="attività 1">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Resources/attivita-2.jpeg" alt="attività 2">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Resources/attivita-3.jpeg" alt="attività 3">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Resources/attivita-4.jpeg" alt="attività 4">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Resources/attivita-5.jpeg" alt="attività 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Resources/attivita-6.jpeg" alt="attività 6">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Resources/attivita-7.jpeg" alt="attività 7">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Resources/attivita-8.jpeg" alt="attività 8">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Resources/attivita-9.jpeg" alt="attività 9">
+        </div>
+    </div>
+
+    <button class="gallery-nav right" onclick="scrollGallery(1)">
+        ›
+    </button>
+
+</div>
+
         <div class="cards-grid">
             <div class="activity-card reveal">
                 <svg class="card-wave" viewBox="0 0 60 60" fill="none">
@@ -385,7 +432,7 @@
         <div class="evento-hero">
             <div class="evento-bg"></div>
             <div class="evento-info">
-                <div class="evento-date-badge reveal">26 Maggio 2026 · ore 9:00</div>
+                <div class="evento-date-badge reveal">Sabato 30 Maggio 2026 · ore 9:00</div>
                 <h2 class="evento-title reveal reveal-delay-1">Echi<br>della<br>Mente</h2>
                 <p class="evento-subtitle reveal reveal-delay-2">Rassegna musicale immersiva sulla salute mentale</p>
                 <p class="evento-desc reveal reveal-delay-2">Un percorso esperienziale tra suono, spazio ed emozione che
@@ -400,7 +447,7 @@
                                 <polyline points="12 6 12 12 16 14" />
                             </svg>
                         </div>
-                        <span>26 Maggio 2026 · 09:00 – 22:00</span>
+                        <span>Sabato 30 Maggio 2026 · 09:00 – 22:00</span>
                     </div>
                     <div class="evento-meta-row">
                         <div class="meta-icon">
@@ -410,7 +457,7 @@
                                 <circle cx="12" cy="10" r="3" />
                             </svg>
                         </div>
-                        <span>Ex Ospedale Psichiatrico, Parma</span>
+                        <span>Via sant’isaia, 90, Bologna</span>
                     </div>
                     <div class="evento-meta-row">
                         <div class="meta-icon">
@@ -500,10 +547,20 @@
             </div>
         </div>
 
+        <div class="echi-gallery reveal">
+                <div class="echi-item">
+                    <img src="Resources/echi-1.jpeg" alt="Echi 1">
+                </div>
+
+                <div class="echi-item">
+                    <img src="Resources/echi-2.jpeg" alt="Echi 2">
+                </div>
+            </div>
+
         <!-- PROGRAMMA -->
         <div class="evento-programma" style="background:var(--deep)">
             <span class="section-label reveal">Il programma</span>
-            <h2 class="section-title reveal reveal-delay-1">26 Maggio —<br><em>Una giornata intera</em></h2>
+            <h2 class="section-title reveal reveal-delay-1">30 Maggio —<br><em>Una giornata intera</em></h2>
             <div class="programma-grid">
                 <div class="programma-time reveal">09:00</div>
                 <div class="programma-content reveal reveal-delay-1">
@@ -597,7 +654,9 @@
                 <p class="section-body reveal reveal-delay-3" style="margin-bottom:36px">Le partnership rappresentano
                     uno strumento fondamentale per ampliare l'impatto e favorire la diffusione di una cultura della
                     salute mentale.</p>
-                <a href="#contatti" class="btn-primary reveal reveal-delay-4">Diventa partner</a>
+                    <div class="hero-ctas">
+                        <a href="#contatti" class="btn-primary reveal reveal-delay-4">Diventa partner</a>
+                    </div>
             </div>
             <div class="reveal reveal-delay-2">
                 <div class="partner-logos">
@@ -639,7 +698,9 @@
                     </p>
                 </div>
             </div>
-            <a href="#contatti" class="btn-primary reveal reveal-delay-3">Contattaci</a>
+            <div class="hero-ctas">
+                <a href="#contatti" class="btn-primary reveal reveal-delay-3">Contattaci</a>
+            </div>
         </div>
     </section>
 
@@ -736,7 +797,7 @@
             <div class="footer-brand">
                 <div class="nav-logo" style="font-size:1.4rem">Fonda Mentis</div>
                 <p>Associazione culturale che promuove la salute mentale attraverso arte, cultura e partecipazione.
-                    Parma, Italia.</p>
+                    Bologna, Italia.</p>
             </div>
             <div class="footer-col">
                 <h5>Associazione</h5>
