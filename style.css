@@ -825,7 +825,7 @@ section {
 }
 
 /* PARTNERSHIP */
-#partnership {
+.partnership {
     background: var(--night);
     border-top: 1px solid rgba(107, 79, 160, 0.1);
     border-bottom: 1px solid rgba(107, 79, 160, 0.1);
@@ -835,9 +835,9 @@ section {
     max-width: 1000px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1fr 1fr;
     gap: 100px;
     align-items: center;
+    justify-content: center;
 }
 
 .partner-logos {
@@ -1659,4 +1659,24 @@ footer {
     .echi-item {
         height: 240px;
     }
+}
+
+/* =========================
+   BUTTON TO PDF
+========================= */
+
+.spazi-download {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.spazi-download-note {
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    line-height: 1.8;
+    color: var(--cream-dim);
+    max-width: 320px;
 }
